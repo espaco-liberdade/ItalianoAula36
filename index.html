@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 36</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 36: Reportando uma Conversa 🇮🇹<br>(Riportare una Conversazione)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 36. Uma parte essencial da comunicação diária é contar aos outros o que alguém nos disse. Na aula de hoje, vamos aprender a fazer isso com o tema "A Fofoca" (<em>il pettegolezzo</em>), explorando o <strong>Discorso Indiretto</strong> (Discurso Indireto). Esta estrutura gramatical permite reportar as palavras de outra pessoa sem citá-las diretamente. Dominar as transformações de pronomes, tempos verbais e advérbios é uma habilidade fundamental do nível B2, que demonstra um controle avançado da língua. Ao final desta aula, você saberá transformar uma conversa direta em uma narrativa fluida. <em>Allora, sei pronto/a a scoprire cosa si dice in giro?</em> (Então, você está pronto/a para descobrir o que andam dizendo por aí?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Conversas e Segredos</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il pettegolezzo</strong> <button class="audio-button" onclick="playAudio('Il pettegolezzo')">🔊</button></td>
+    <td>A fofoca<br><span class="ipa">/il pet.te.ɡoˈlet.tso/</span><br><span class="pronuncia-guia">(Il pet-te-go-LÉT-tso)</span></td>
+    <td><strong>Svelare / Rivelare</strong> <button class="audio-button" onclick="playAudio('Svelare')">🔊</button></td>
+    <td>Revelar<br><span class="ipa">/zveˈla.re/, /ri.veˈla.re/</span><br><span class="pronuncia-guia">(Zve-LÁ-re / Ri-ve-LÁ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La voce (che gira)</strong> <button class="audio-button" onclick="playAudio('La voce che gira')">🔊</button></td>
+    <td>O boato (que circula)<br><span class="ipa">/la ˈvo.tʃe ke ˈdʒi.ra/</span><br><span class="pronuncia-guia">(La VÔ-tche ke DJÍ-ra)</span></td>
+    <td><strong>Mantenere un segreto</strong> <button class="audio-button" onclick="playAudio('Mantenere un segreto')">🔊</button></td>
+    <td>Manter um segredo<br><span class="ipa">/man.teˈne.re un seˈɡre.to/</span><br><span class="pronuncia-guia">(Man-te-NÊ-re un se-GRÊ-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il segreto</strong> <button class="audio-button" onclick="playAudio('Il segreto')">🔊</button></td>
+    <td>O segredo<br><span class="ipa">/il seˈɡre.to/</span><br><span class="pronuncia-guia">(Il se-GRÊ-to)</span></td>
+    <td><strong>La conversazione</strong> <button class="audio-button" onclick="playAudio('La conversazione')">🔊</button></td>
+    <td>A conversa<br><span class="ipa">/la kon.ver.satˈtsjo.ne/</span><br><span class="pronuncia-guia">(La con-ver-sa-TSIÔ-ne)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Spettegolare</strong> <button class="audio-button" onclick="playAudio('Spettegolare')">🔊</button></td>
+    <td>Fofocar<br><span class="ipa">/spet.te.ɡoˈla.re/</span><br><span class="pronuncia-guia">(Spet-te-go-LÁ-re)</span></td>
+    <td><strong>Affermare</strong> <button class="audio-button" onclick="playAudio('Affermare')">🔊</button></td>
+    <td>Afirmar<br><span class="ipa">/af.ferˈma.re/</span><br><span class="pronuncia-guia">(Af-fer-MÁ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Raccontare</strong> <button class="audio-button" onclick="playAudio('Raccontare')">🔊</button></td>
+    <td>Contar, Relatar<br><span class="ipa">/rak.konˈta.re/</span><br><span class="pronuncia-guia">(Rak-con-TÁ-re)</span></td>
+    <td><strong>Negare</strong> <button class="audio-button" onclick="playAudio('Negare')">🔊</button></td>
+    <td>Negar<br><span class="ipa">/neˈɡa.re/</span><br><span class="pronuncia-guia">(Ne-GÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Dire</strong> <button class="audio-button" onclick="playAudio('Dire')">🔊</button></td>
+    <td>Dizer<br><span class="ipa">/ˈdi.re/</span><br><span class="pronuncia-guia">(DÍ-re)</span></td>
+    <td><strong>Aggiungere</strong> <button class="audio-button" onclick="playAudio('Aggiungere')">🔊</button></td>
+    <td>Acrescentar<br><span class="ipa">/adˈdʒun.dʒe.re/</span><br><span class="pronuncia-guia">(Ad-DJÚN-dje-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Spiegare</strong> <button class="audio-button" onclick="playAudio('Spiegare')">🔊</button></td>
+    <td>Explicar<br><span class="ipa">/spjeˈɡa.re/</span><br><span class="pronuncia-guia">(Spie-GÁ-re)</span></td>
+    <td><strong>Confermare</strong> <button class="audio-button" onclick="playAudio('Confermare')">🔊</button></td>
+    <td>Confirmar<br><span class="ipa">/kon.ferˈma.re/</span><br><span class="pronuncia-guia">(Con-fer-MÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Sussurrare</strong> <button class="audio-button" onclick="playAudio('Sussurrare')">🔊</button></td>
+    <td>Sussurrar<br><span class="ipa">/sus.surˈra.re/</span><br><span class="pronuncia-guia">(Sus-sur-RÁ-re)</span></td>
+    <td><strong>Incredibile</strong> <button class="audio-button" onclick="playAudio('Incredibile')">🔊</button></td>
+    <td>Inacreditável<br><span class="ipa">/in.kreˈdi.bi.le/</span><br><span class="pronuncia-guia">(In-cre-DÍ-bi-le)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Gridare / Urlare</strong> <button class="audio-button" onclick="playAudio('Gridare')">🔊</button></td>
+    <td>Gritar<br><span class="ipa">/ɡriˈda.re/, /urˈla.re/</span><br><span class="pronuncia-guia">(Gri-DÁ-re / Ur-LÁ-re)</span></td>
+    <td><strong>La bugia</strong> <button class="audio-button" onclick="playAudio('La bugia')">🔊</button></td>
+    <td>A mentira<br><span class="ipa">/la buˈdʒi.a/</span><br><span class="pronuncia-guia">(La bu-DJÍ-a)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Chiedere</strong> <button class="audio-button" onclick="playAudio('Chiedere')">🔊</button></td>
+    <td>Perguntar<br><span class="ipa">/ˈkjɛ.de.re/</span><br><span class="pronuncia-guia">(QUIÉ-de-re)</span></td>
+    <td><strong>La verità</strong> <button class="audio-button" onclick="playAudio('La verità')">🔊</button></td>
+    <td>A verdade<br><span class="ipa">/la ve.riˈta/</span><br><span class="pronuncia-guia">(La ve-ri-TÁ)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Il Discorso Indiretto</h4>
+  <p>O discurso indireto serve para reportar as palavras de alguém sem usar aspas. Isso exige algumas transformações gramaticais. O verbo introdutor é geralmente <strong>dire che</strong> (dizer que) ou <strong>chiedere se</strong> (perguntar se).</p>
+  
+  <h4>As 3 Principais Transformações</h4>
+  <p>Quando passamos do discurso direto para o indireto, três tipos de mudanças ocorrem:</p>
+  <p><strong>1. Mudança de Pronomes e Possessivos:</strong> A perspectiva muda.</p>
+   <table>
+    <tr><th>Discurso Direto</th><th>Discurso Indireto</th></tr>
+    <tr><td>Marco: "<strong>Io</strong> vado a casa <strong>mia</strong>."</td><td>Marco ha detto che <strong>lui</strong> va a casa <strong>sua</strong>.</td></tr>
+    <tr><td>Anna a me: "<strong>Tu</strong> sei il <strong>mio</strong> migliore amico."</td><td>Anna mi ha detto che <strong>io</strong> sono il <strong>suo</strong> migliore amico.</td></tr>
+  </table>
+
+  <p><strong>2. Mudança de Expressões de Tempo e Lugar:</strong> A referência espacial e temporal muda.</p>
+    <table>
+        <tr><th>Discurso Direto</th><th>Discurso Indireto</th></tr>
+        <tr><td><strong>oggi</strong> (hoje)</td><td><strong>quel giorno</strong> (aquele dia)</td></tr>
+        <tr><td><strong>ieri</strong> (ontem)</td><td><strong>il giorno prima</strong> (o dia anterior)</td></tr>
+        <tr><td><strong>domani</strong> (amanhã)</td><td><strong>il giorno dopo</strong> (o dia seguinte)</td></tr>
+        <tr><td><strong>qui / qua</strong> (aqui)</td><td><strong>lì / là</strong> (ali, lá)</td></tr>
+        <tr><td><strong>questo</strong> (este)</td><td><strong>quello</strong> (aquele)</td></tr>
+    </table>
+    <p>Exemplo: Luca: "<strong>Oggi</strong> vado a Roma." -> Luca ha detto che <strong>quel giorno</strong> andava a Roma.</p>
+    
+  <p><strong>3. Mudança dos Tempos Verbais (Concordanza dei Tempi):</strong> Esta é a parte mais complexa, típica do nível B2/C1. A regra principal depende do tempo do verbo introdutor (ex: <em>dice</em> vs <em>ha detto</em>).</p>
+    <ul>
+        <li>Se o verbo introdutor está no <strong>PRESENTE</strong> (<em>Marco dice che...</em>), o tempo da frase reportada geralmente <strong>NÃO MUDA</strong>.</li>
+        <li>Se o verbo introdutor está no <strong>PASSADO</strong> (<em>Marco ha detto che...</em>), o tempo da frase reportada "recua" no tempo. (Isso será aprofundado nos próximos níveis).</li>
+    </ul>
+    <p>Nesta aula, vamos focar principalmente na <strong>transformação com o verbo introdutor no presente</strong>, que é o primeiro passo para dominar o discurso indireto.</p>
+     <table>
+        <tr><th>Discurso Direto</th><th>Discurso Indireto (verbo introdutor no presente)</th></tr>
+        <tr><td>Anna: "<strong>Ho</strong> fame."</td><td>Anna <strong>dice che ha</strong> fame.</td></tr>
+        <tr><td>Marco: "Ieri <strong>ho lavorato</strong> molto."</td><td>Marco <strong>dice che</strong> ieri <strong>ha lavorato</strong> molto.</td></tr>
+        <tr><td>Bambini: "Domani <strong>andremo</strong> al parco."</td><td>I bambini <strong>dicono che</strong> domani <strong>andranno</strong> al parco.</td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. <strong>Marco:</strong> "Sono molto stanco oggi."<br><strong>Reportando:</strong> Marco dice che è molto stanco. <button class="audio-button" onclick="playAudio('Marco dice che è molto stanco.')">🔊</button></td><td><span class="ipa">/ˈmar.ko ˈdi.tʃe ke ɛ ˈmol.to ˈstaŋ.ko/</span><br><span class="pronuncia-guia">(MÁR-co DÍ-tche ke é MÓL-to STÁN-co)</span></td><td><strong>Marco:</strong> "Estou muito cansado hoje."<br><strong>Reportando:</strong> Marco diz que está muito cansado.</td></tr>
+    <tr><td>2. <strong>Giulia:</strong> "Ieri ho visto un film bellissimo."<br><strong>Reportando:</strong> Giulia dice che ieri ha visto un film bellissimo. <button class="audio-button" onclick="playAudio('Giulia dice che ieri ha visto un film bellissimo.')">🔊</button></td><td><span class="ipa">/ˈdʒu.lja ˈdi.tʃe ke ˈjɛ.ri a ˈvi.sto um ˈfilm belˈlis.si.mo/</span><br><span class="pronuncia-guia">(DJÚ-lia DÍ-tche ke ié-ri á VÍS-to um film bel-LÍS-si-mo)</span></td><td><strong>Giulia:</strong> "Ontem vi um filme belíssimo."<br><strong>Reportando:</strong> Giulia diz que ontem viu um filme belíssimo.</td></tr>
+    <tr><td>3. <strong>Bambini:</strong> "Domani andremo in gita."<br><strong>Reportando:</strong> I bambini dicono che domani andranno in gita. <button class="audio-button" onclick="playAudio('I bambini dicono che domani andranno in gita.')">🔊</button></td><td><span class="ipa">/i bamˈbi.ni ˈdi.ko.no ke doˈma.ni anˈdran.no in ˈdʒi.ta/</span><br><span class="pronuncia-guia">(I bam-BÍ-ni DÍ-co-no ke do-MÁ-ni an-DRÁN-no in DJÍ-ta)</span></td><td><strong>Crianças:</strong> "Amanhã iremos passear."<br><strong>Reportando:</strong> As crianças dizem que amanhã irão passear.</td></tr>
+    <tr><td>4. <strong>Mio padre:</strong> "Devo lavorare fino a tardi."<br><strong>Reportando:</strong> Mio padre afferma che deve lavorare fino a tardi. <button class="audio-button" onclick="playAudio('Mio padre afferma che deve lavorare fino a tardi.')">🔊</button></td><td><span class="ipa">/ˈmi.o ˈpa.dre afˈfer.ma ke ˈde.ve la.voˈra.re ˈfi.no a ˈtar.di/</span><br><span class="pronuncia-guia">(MÍ-o PÁ-dre af-FÉR-ma ke DÊ-ve la-vo-RÁ-re FÍ-no a TÁR-di)</span></td><td><strong>Meu pai:</strong> "Tenho que trabalhar até tarde."<br><strong>Reportando:</strong> Meu pai afirma que tem que trabalhar até tarde.</td></tr>
+    <tr><td>5. <strong>Tu a me:</strong> "Ho bisogno del tuo aiuto."<br><strong>Reportando:</strong> Mi dici che hai bisogno del mio aiuto. <button class="audio-button" onclick="playAudio('Mi dici che hai bisogno del mio aiuto.')">🔊</button></td><td><span class="ipa">/mi ˈdi.tʃi ke ˈai biˈzoɲ.ɲo del ˈmi.o aˈju.to/</span><br><span class="pronuncia-guia">(Mi DÍ-tchi ke ái bi-ZÔ-nho del MÍ-o a-IÚ-to)</span></td><td><strong>Você para mim:</strong> "Preciso da sua ajuda."<br><strong>Reportando:</strong> Você me diz que precisa da minha ajuda.</td></tr>
+    <tr><td>6. <strong>Maria a te:</strong> "Ti telefono più tardi."<br><strong>Reportando:</strong> Maria ti dice che ti telefonerà più tardi. <button class="audio-button" onclick="playAudio('Maria ti dice che ti telefonerà più tardi.')">🔊</button></td><td><span class="ipa">/maˈri.a ti ˈdi.tʃe ke ti te.le.fo.neˈra ˈpju ˈtar.di/</span><br><span class="pronuncia-guia">(Ma-RÍ-a ti DÍ-tche ke ti te-le-fo-ne-RÁ piú TÁR-di)</span></td><td><strong>Maria para você:</strong> "Te telefono mais tarde."<br><strong>Reportando:</strong> Maria te diz que te telefonará mais tarde.</td></tr>
+    <tr><td>7. <strong>Luca:</strong> "Non ho capito la domanda."<br><strong>Reportando:</strong> Luca spiega di non aver capito la domanda. <button class="audio-button" onclick="playAudio('Luca spiega di non aver capito la domanda.')">🔊</button></td><td><span class="ipa">/ˈlu.ka ˈspjɛ.ɡa di non aˈver kaˈpi.to la doˈman.da/</span><br><span class="pronuncia-guia">(LÚ-ca SPIÉ-ga di non a-VÉR ca-PÍ-to la do-MÁN-da)</span></td><td><strong>Luca:</strong> "Não entendi a pergunta."<br><strong>Reportando:</strong> Luca explica que não entendeu a pergunta.</td></tr>
+    <tr><td>8. <strong>Giornalista:</strong> "Il governo annuncerà nuove leggi."<br><strong>Reportando:</strong> Il telegiornale dice che il governo annuncerà nuove leggi. <button class="audio-button" onclick="playAudio('Il telegiornale dice che il governo annuncerà nuove leggi.')">🔊</button></td><td><span class="ipa">/il te.le.dʒorˈna.le ˈdi.tʃe ke il ɡoˈvɛr.no an.nun.tʃeˈra ˈnwɔ.ve ˈled.dʒi/</span><br><span class="pronuncia-guia">(Il te-le-djor-NÁ-le DÍ-tche ke il go-VÉR-no an-nun-tche-RÁ NUÔ-ve LÉ-dji)</span></td><td><strong>Jornalista:</strong> "O governo anunciará novas leis."<br><strong>Reportando:</strong> O telejornal diz que o governo anunciará novas leis.</td></tr>
+    <tr><td>9. <strong>Anna:</strong> "Dove sei stato?"<br><strong>Reportando:</strong> Anna mi chiede dove sono stato. <button class="audio-button" onclick="playAudio('Anna mi chiede dove sono stato.')">🔊</button></td><td><span class="ipa">/ˈan.na mi ˈkjɛ.de ˈdo.ve ˈso.no ˈsta.to/</span><br><span class="pronuncia-guia">(ÁN-na mi QUIÉ-de DÔ-ve SÔ-no STÁ-to)</span></td><td><strong>Anna:</strong> "Onde você esteve?"<br><strong>Reportando:</strong> Anna me pergunta onde eu estive.</td></tr>
+    <tr><td>10. <strong>Marco:</strong> "Vieni alla festa?"<br><strong>Reportando:</strong> Marco mi chiede se vengo alla festa. <button class="audio-button" onclick="playAudio('Marco mi chiede se vengo alla festa.')">🔊</button></td><td><span class="ipa">/ˈmar.ko mi ˈkjɛ.de se ˈvɛŋ.ɡo ˈal.la ˈfɛ.sta/</span><br><span class="pronuncia-guia">(MÁR-co mi QUIÉ-de se VÊN-go ÁL-la FÉS-ta)</span></td><td><strong>Marco:</strong> "Você vem à festa?"<br><strong>Reportando:</strong> Marco me pergunta se eu vou à festa.</td></tr>
+    <tr><td>11. <strong>Mamma:</strong> "Metti in ordine la tua camera!"<br><strong>Reportando:</strong> La mamma mi dice di mettere in ordine la mia camera. <button class="audio-button" onclick="playAudio('La mamma mi dice di mettere in ordine la mia camera.')">🔊</button></td><td><span class="ipa">/la ˈmam.ma mi ˈdi.tʃe di ˈmet.te.re in ˈor.di.ne la ˈmi.a ˈka.me.ra/</span><br><span class="pronuncia-guia">(La MÁM-ma mi DÍ-tche di MÉT-te-re in ÓR-di-ne la MÍ-a CÁ-me-ra)</span></td><td><strong>Mamãe:</strong> "Arrume seu quarto!"<br><strong>Reportando:</strong> A mamãe me diz para arrumar meu quarto.</td></tr>
+    <tr><td>12. <strong>Paolo:</strong> "Non voglio uscire stasera."<br><strong>Reportando:</strong> Paolo dice che non vuole uscire stasera. <button class="audio-button" onclick="playAudio('Paolo dice che non vuole uscire stasera.')">🔊</button></td><td><span class="ipa">/ˈpa.o.lo ˈdi.tʃe ke non ˈvwɔ.le uʃˈʃi.re staˈse.ra/</span><br><span class="pronuncia-guia">(PÁ-o-lo DÍ-tche ke non VUÔ-le u-SHÍ-re sta-SÊ-ra)</span></td><td><strong>Paolo:</strong> "Não quero sair esta noite."<br><strong>Reportando:</strong> Paolo diz que não quer sair esta noite.</td></tr>
+    <tr><td>13. <strong>Giorgio a noi:</strong> "Vi aspetto al bar."<br><strong>Reportando:</strong> Giorgio ci dice che ci aspetta al bar. <button class="audio-button" onclick="playAudio('Giorgio ci dice che ci aspetta al bar.')">🔊</button></td><td><span class="ipa">/ˈdʒɔr.dʒo tʃi ˈdi.tʃe ke tʃi aˈspɛt.ta al ˈbar/</span><br><span class="pronuncia-guia">(DJÓR-djo tchi DÍ-tche ke tchi as-PÉT-ta al bar)</span></td><td><strong>Giorgio para nós:</strong> "Espero vocês no bar."<br><strong>Reportando:</strong> Giorgio nos diz que nos espera no bar.</td></tr>
+    <tr><td>14. <strong>Lei:</strong> "Il mio treno parte alle nove."<br><strong>Reportando:</strong> Lei dice che il suo treno parte alle nove. <button class="audio-button" onclick="playAudio('Lei dice che il suo treno parte alle nove.')">🔊</button></td><td><span class="ipa">/ˈlɛi ˈdi.tʃe ke il ˈsu.o ˈtrɛ.no ˈpar.te ˈal.le ˈnɔ.ve/</span><br><span class="pronuncia-guia">(Léi DÍ-tche ke il SÚ-o TRÉ-no PÁR-te ÁL-le NÓ-ve)</span></td><td><strong>Ela:</strong> "Meu trem parte às nove."<br><strong>Reportando:</strong> Ela diz que o trem dela parte às nove.</td></tr>
+    <tr><td>15. <strong>Loro:</strong> "Siamo andati in vacanza in Grecia."<br><strong>Reportando:</strong> Loro raccontano che sono andati in vacanza in Grecia. <button class="audio-button" onclick="playAudio('Loro raccontano che sono andati in vacanza in Grecia.')">🔊</button></td><td><span class="ipa">/ˈlo.ro rakˈkon.ta.no ke ˈso.no anˈda.ti in vaˈkan.tsa in ˈɡrɛ.tʃa/</span><br><span class="pronuncia-guia">(LÔ-ro rak-CÔN-ta-no ke SÔ-no an-DÁ-ti in va-CÁN-tsa in GRÉ-tcha)</span></td><td><strong>Eles:</strong> "Fomos de férias para a Grécia."<br><strong>Reportando:</strong> Eles contam que foram de férias para a Grécia.</td></tr>
+    <tr><td>16. <strong>Il professore:</strong> "Domani non ci sarà lezione."<br><strong>Reportando:</strong> Il professore informa che domani non ci sarà lezione. <button class="audio-button" onclick="playAudio('Il professore informa che domani non ci sarà lezione.')">🔊</button></td><td><span class="ipa">/il pro.fesˈso.re inˈfor.ma ke doˈma.ni non tʃi saˈra letˈtsjo.ne/</span><br><span class="pronuncia-guia">(Il pro-fes-SÔ-re in-FÓR-ma ke do-MÁ-ni non tchi sa-RÁ le-TSIÔ-ne)</span></td><td><strong>O professor:</strong> "Amanhã não haverá aula."<br><strong>Reportando:</strong> O professor informa que amanhã não haverá aula.</td></tr>
+    <tr><td>17. <strong>Amica:</strong> "Mi sono comprata un vestito nuovo."<br><strong>Reportando:</strong> La mia amica dice che si è comprata un vestito nuovo. <button class="audio-button" onclick="playAudio('La mia amica dice che si è comprata un vestito nuovo.')">🔊</button></td><td><span class="ipa">/la ˈmi.a aˈmi.ka ˈdi.tʃe ke si ɛ komˈpra.ta un veˈsti.to ˈnwɔ.vo/</span><br><span class="pronuncia-guia">(La MÍ-a a-MÍ-ca DÍ-tche ke si é com-PRÁ-ta un ves-TÍ-to NUÔ-vo)</span></td><td><strong>Amiga:</strong> "Comprei um vestido novo para mim."<br><strong>Reportando:</strong> Minha amiga diz que comprou um vestido novo para si.</td></tr>
+    <tr><td>18. <strong>Carlo:</strong> "Non so se verrò alla cena."<br><strong>Reportando:</strong> Carlo dice che non sa se verrà alla cena. <button class="audio-button" onclick="playAudio('Carlo dice che non sa se verrà alla cena.')">🔊</button></td><td><span class="ipa">/ˈkar.lo ˈdi.tʃe ke non sa se verˈra ˈal.la ˈtʃe.na/</span><br><span class="pronuncia-guia">(CÁR-lo DÍ-tche ke non sá se ver-RÁ ÁL-la TCHÊ-na)</span></td><td><strong>Carlo:</strong> "Não sei se virei ao jantar."<br><strong>Reportando:</strong> Carlo diz que não sabe se virá ao jantar.</td></tr>
+    <tr><td>19. <strong>Io a te:</strong> "Ti chiamo dopo."<br><strong>Reportando:</strong> Ti dico che ti chiamo dopo. <button class="audio-button" onclick="playAudio('Ti dico che ti chiamo dopo.')">🔊</button></td><td><span class="ipa">/ti ˈdi.ko ke ti ˈkja.mo ˈdɔ.po/</span><br><span class="pronuncia-guia">(Ti DÍ-co ke ti QUIÁ-mo DÔ-po)</span></td><td><strong>Eu para você:</strong> "Te ligo depois."<br><strong>Reportando:</strong> Eu te digo que te ligo depois.</td></tr>
+    <tr><td>20. <strong>Voi a noi:</strong> "Siamo molto felici per voi."<br><strong>Reportando:</strong> Ci dite che siete molto felici per noi. <button class="audio-button" onclick="playAudio('Ci dite che siete molto felici per noi.')">🔊</button></td><td><span class="ipa">/tʃi ˈdi.te ke ˈsjɛ.te ˈmol.to feˈli.tʃi per ˈnoi/</span><br><span class="pronuncia-guia">(Tchi DÍ-te ke SIÉ-te MÓL-to fe-LÍ-tchi per nói)</span></td><td><strong>Vocês para nós:</strong> "Estamos muito felizes por vocês."<br><strong>Reportando:</strong> Vocês nos dizem que estão muito felizes por nós.</td></tr>
+    <tr><td>21. <strong>Meteo:</strong> "Domani ci sarà il sole."<br><strong>Reportando:</strong> Le previsioni dicono che domani ci sarà il sole. <button class="audio-button" onclick="playAudio('Le previsioni dicono che domani ci sarà il sole.')">🔊</button></td><td><span class="ipa">/le pre.viˈzjo.ni ˈdi.ko.no ke doˈma.ni tʃi saˈra il ˈso.le/</span><br><span class="pronuncia-guia">(Le pre-vi-ZIÔ-ni DÍ-co-no ke do-MÁ-ni tchi sa-RÁ il SÔ-le)</span></td><td><strong>Previsão:</strong> "Amanhã fará sol."<br><strong>Reportando:</strong> A previsão diz que amanhã fará sol.</td></tr>
+    <tr><td>22. <strong>Giornalista:</strong> "Il presidente ha firmato la nuova legge."<br><strong>Reportando:</strong> Il giornale scrive che il presidente ha firmato la nuova legge. <button class="audio-button" onclick="playAudio('Il giornale scrive che il presidente ha firmato la nuova legge.')">🔊</button></td><td><span class="ipa">/il dʒorˈna.le ˈskri.ve ke il pre.ziˈdɛn.te a firˈma.to la ˈnwɔ.va ˈled.dʒe/</span><br><span class="pronuncia-guia">(Il djor-NÁ-le SCRÍ-ve ke il pre-zi-DÊN-te á fir-MÁ-to la NUÔ-va LÉ-dje)</span></td><td><strong>Jornalista:</strong> "O presidente assinou a nova lei."<br><strong>Reportando:</strong> O jornal escreve que o presidente assinou a nova lei.</td></tr>
+    <tr><td>23. <strong>Anna:</strong> "Mio fratello vive qui."<br><strong>Reportando:</strong> Anna mi ha detto che suo fratello vive lì. <button class="audio-button" onclick="playAudio('Anna mi ha detto che suo fratello vive lì.')">🔊</button></td><td><span class="ipa">/ˈan.na mi a ˈdet.to ke ˈsu.o fraˈtɛl.lo ˈvi.ve li/</span><br><span class="pronuncia-guia">(ÁN-na mi á DÉT-to ke SÚ-o fra-TÉL-lo VÍ-ve lí)</span></td><td><strong>Anna:</strong> "Meu irmão mora aqui."<br><strong>Reportando:</strong> Anna me disse que o irmão dela mora lá.</td></tr>
+    <tr><td>24. <strong>Paolo:</strong> "Ieri non sono andato al lavoro."<br><strong>Reportando:</strong> Paolo ha raccontato che il giorno prima non era andato al lavoro. <button class="audio-button" onclick="playAudio('Paolo ha raccontato che il giorno prima non era andato al lavoro.')">🔊</button></td><td><span class="ipa">/ˈpa.o.lo a rak.konˈta.to ke il ˈdʒor.no ˈpri.ma non ˈɛ.ra anˈda.to al laˈvo.ro/</span><br><span class="pronuncia-guia">(PÁ-o-lo á rak-con-TÁ-to ke il DJÓR-no PRÍ-ma non É-ra an-DÁ-to al la-VÔ-ro)</span></td><td><strong>Paolo:</strong> "Ontem não fui trabalhar."<br><strong>Reportando:</strong> Paolo contou que no dia anterior não tinha ido trabalhar.</td></tr>
+    <tr><td>25. <strong>Laura:</strong> "Ho comprato questo vestito la settimana scorsa."<br><strong>Reportando:</strong> Laura ha spiegato che aveva comprato quel vestito la settimana prima. <button class="audio-button" onclick="playAudio('Laura ha spiegato che aveva comprato quel vestito la settimana prima.')">🔊</button></td><td><span class="ipa">/ˈlau.ra a spjeˈɡa.to ke aˈve.va komˈpra.to kwel veˈsti.to la set.tiˈma.na ˈpri.ma/</span><br><span class="pronuncia-guia">(LÁU-ra á spie-GÁ-to ke a-VÊ-va com-PRÁ-to quél ves-TÍ-to la set-ti-MÁ-na PRÍ-ma)</span></td><td><strong>Laura:</strong> "Comprei este vestido na semana passada."<br><strong>Reportando:</strong> Laura explicou que tinha comprado aquele vestido na semana anterior.</td></tr>
+    <tr><td>26. <strong>Marco:</strong> "Non verrò."<br><strong>Reportando:</strong> Marco ha detto che non sarebbe venuto. <button class="audio-button" onclick="playAudio('Marco ha detto che non sarebbe venuto.')">🔊</button></td><td><span class="ipa">/ˈmar.ko a ˈdet.to ke non saˈrɛb.be veˈnu.to/</span><br><span class="pronuncia-guia">(MÁR-co á DÉT-to ke non sa-RÉB-be ve-NÚ-to)</span></td><td><strong>Marco:</strong> "Não virei."<br><strong>Reportando:</strong> Marco disse que não viria.</td></tr>
+    <tr><td>27. <strong>Maria:</strong> "Che bella sorpresa!"<br><strong>Reportando:</strong> Maria ha detto che era una bella sorpresa. <button class="audio-button" onclick="playAudio('Maria ha detto che era una bella sorpresa.')">🔊</button></td><td><span class="ipa">/maˈri.a a ˈdet.to ke ˈɛ.ra ˈu.na ˈbɛl.la sorˈpre.za/</span><br><span class="pronuncia-guia">(Ma-RÍ-a á DÉT-to ke É-ra Ú-na BÉL-la sor-PRÊ-za)</span></td><td><strong>Maria:</strong> "Que bela surpresa!"<br><strong>Reportando:</strong> Maria disse que era uma bela surpresa.</td></tr>
+    <tr><td>28. <strong>Io:</strong> "Ho sonno."<br><strong>Reportando:</strong> Ho detto che avevo sonno. <button class="audio-button" onclick="playAudio('Ho detto che avevo sonno.')">🔊</button></td><td><span class="ipa">/ɔ ˈdet.to ke aˈve.vo ˈsɔn.no/</span><br><span class="pronuncia-guia">(Ó DÉT-to ke a-VÊ-vo SÓN-no)</span></td><td><strong>Eu:</strong> "Estou com sono."<br><strong>Reportando:</strong> Eu disse que estava com sono.</td></tr>
+    <tr><td>29. <strong>Lei:</strong> "Non posso aiutarti."<br><strong>Reportando:</strong> Lei ha risposto che non poteva aiutarmi. <button class="audio-button" onclick="playAudio('Lei ha risposto che non poteva aiutarmi.')">🔊</button></td><td><span class="ipa">/ˈlɛi a riˈspo.sto ke nom poˈte.va a.juˈtar.mi/</span><br><span class="pronuncia-guia">(Léi á ris-PÔS-to ke nom po-TÊ-va a-iu-TÁ-mi)</span></td><td><strong>Ela:</strong> "Não posso te ajudar."<br><strong>Reportando:</strong> Ela respondeu que não podia me ajudar.</td></tr>
+    <tr><td>30. <strong>Loro:</strong> "Siamo d'accordo."<br><strong>Reportando:</strong> Loro hanno confermato che erano d'accordo. <button class="audio-button" onclick="playAudio('Loro hanno confermato che erano d\'accordo.')">🔊</button></td><td><span class="ipa">/ˈlo.ro ˈan.no kon.ferˈma.to ke ˈɛ.ra.no dakˈkɔr.do/</span><br><span class="pronuncia-guia">(LÔ-ro ÁN-no con-fer-MÁ-to ke É-ra-no dak-CÓR-do)</span></td><td><strong>Eles:</strong> "Estamos de acordo."<br><strong>Reportando:</strong> Eles confirmaram que estavam de acordo.</td></tr>
+    <tr><td>31. <strong>Carlo:</strong> "Forse arriverò in ritardo."<br><strong>Reportando:</strong> Carlo ha aggiunto che forse sarebbe arrivato in ritardo. <button class="audio-button" onclick="playAudio('Carlo ha aggiunto che forse sarebbe arrivato in ritardo.')">🔊</button></td><td><span class="ipa">/ˈkar.lo a adˈdʒun.to ke ˈfor.se saˈrɛb.be ar.riˈva.to in riˈtar.do/</span><br><span class="pronuncia-guia">(CÁR-lo á ad-DJÚN-to ke FÓR-se sa-RÉB-be ar-ri-VÁ-to in ri-TÁR-do)</span></td><td><strong>Carlo:</strong> "Talvez eu chegue atrasado."<br><strong>Reportando:</strong> Carlo acrescentou que talvez chegaria atrasado.</td></tr>
+    <tr><td>32. <strong>Io:</strong> "Non dirò il tuo segreto a nessuno."<br><strong>Reportando:</strong> Ho promesso che non avrei detto il suo segreto a nessuno. <button class="audio-button" onclick="playAudio('Ho promesso che non avrei detto il suo segreto a nessuno.')">🔊</button></td><td><span class="ipa">/ɔ proˈmes.so ke non aˈvrɛi ˈdet.to il ˈsu.o seˈɡre.to a nesˈsu.no/</span><br><span class="pronuncia-guia">(Ó pro-MÉS-so ke non a-VRÉI DÉT-to il SÚ-o se-GRÊ-to a nes-SÚ-no)</span></td><td><strong>Eu:</strong> "Não contarei seu segredo a ninguém."<br><strong>Reportando:</strong> Prometi que não contaria o segredo dele/dela a ninguém.</td></tr>
+    <tr><td>33. <strong>Mamma:</strong> "Dove hai messo le mie chiavi?"<br><strong>Reportando:</strong> La mamma mi ha chiesto dove avessi messo le sue chiavi. <button class="audio-button" onclick="playAudio('La mamma mi ha chiesto dove avessi messo le sue chiavi.')">🔊</button></td><td><span class="ipa">/la ˈmam.ma mi a ˈkjɛ.sto ˈdo.ve aˈves.si ˈmes.so le ˈsu.e ˈkja.vi/</span><br><span class="pronuncia-guia">(La MÁM-ma mi á QUIÊS-to DÔ-ve a-VÉS-si MÉS-so le SÚ-e QUIÁ-vi)</span></td><td><strong>Mamãe:</strong> "Onde você colocou minhas chaves?"<br><strong>Reportando:</strong> A mamãe me perguntou onde eu tinha colocado as chaves dela.</td></tr>
+    <tr><td>34. <strong>Loro:</strong> "Quando partirete?"<br><strong>Reportando:</strong> Ci hanno chiesto quando saremmo partiti. <button class="audio-button" onclick="playAudio('Ci hanno chiesto quando saremmo partiti.')">🔊</button></td><td><span class="ipa">/tʃi ˈan.no ˈkjɛ.sto ˈkwan.do saˈrɛm.mo parˈti.ti/</span><br><span class="pronuncia-guia">(Tchi ÁN-no QUIÊS-to QUÁN-do sa-RÊM-mo par-TÍ-ti)</span></td><td><strong>Eles:</strong> "Quando vocês partirão?"<br><strong>Reportando:</strong> Eles nos perguntaram quando partiríamos.</td></tr>
+    <tr><td>35. <strong>Tu:</strong> "Non è vero!"<br><strong>Reportando:</strong> Tu hai negato e hai detto che non era vero. <button class="audio-button" onclick="playAudio('Tu hai negato e hai detto che non era vero.')">🔊</button></td><td><span class="ipa">/tu ˈai neˈɡa.to e ˈai ˈdet.to ke non ˈɛ.ra ˈve.ro/</span><br><span class="pronuncia-guia">(Tu ái ne-GÁ-to e ái DÉT-to ke non É-ra VÊ-ro)</span></td><td><strong>Você:</strong> "Não é verdade!"<br><strong>Reportando:</strong> Você negou e disse que não era verdade.</td></tr>
+    <tr><td>36. <strong>Io:</strong> "Non voglio parlare di questo argomento."<br><strong>Reportando:</strong> Ho detto che non volevo parlare di quell'argomento. <button class="audio-button" onclick="playAudio('Ho detto che non volevo parlare di quell\'argomento.')">🔊</button></td><td><span class="ipa">/ɔ ˈdet.to ke non voˈle.vo parˈla.re di kwel.lar.ɡoˈmen.to/</span><br><span class="pronuncia-guia">(Ó DÉT-to ke non vo-LÊ-vo par-LÁ-re di quel-lar-go-MÊN-to)</span></td><td><strong>Eu:</strong> "Não quero falar sobre este assunto."<br><strong>Reportando:</strong> Eu disse que não queria falar sobre aquele assunto.</td></tr>
+    <tr><td>37. <strong>Anna:</strong> "Devo andare via."<br><strong>Reportando:</strong> Anna ha detto che doveva andare via. <button class="audio-button" onclick="playAudio('Anna ha detto che doveva andare via.')">🔊</button></td><td><span class="ipa">/ˈan.na a ˈdet.to ke doˈve.va anˈda.re ˈvi.a/</span><br><span class="pronuncia-guia">(ÁN-na á DÉT-to ke do-VÊ-va an-DÁ-re VÍ-a)</span></td><td><strong>Anna:</strong> "Tenho que ir embora."<br><strong>Reportando:</strong> Anna disse que tinha que ir embora.</td></tr>
+    <tr><td>38. <strong>Lui:</strong> "Ti amo."<br><strong>Reportando:</strong> Mi ha detto che mi amava. <button class="audio-button" onclick="playAudio('Mi ha detto che mi amava.')">🔊</button></td><td><span class="ipa">/mi a ˈdet.to ke mi aˈma.va/</span><br><span class="pronuncia-guia">(Mi á DÉT-to ke mi a-MÁ-va)</span></td><td><strong>Ele:</strong> "Eu te amo."<br><strong>Reportando:</strong> Ele me disse que me amava.</td></tr>
+    <tr><td>39. <strong>Lei:</strong> "Non ci credo!"<br><strong>Reportando:</strong> Lei ha risposto che non ci credeva. <button class="audio-button" onclick="playAudio('Lei ha risposto che non ci credeva.')">🔊</button></td><td><span class="ipa">/ˈlɛi a riˈspo.sto ke non tʃi kreˈde.va/</span><br><span class="pronuncia-guia">(Léi á ris-PÔS-to ke non tchi cre-DÊ-va)</span></td><td><strong>Ela:</strong> "Não acredito (nisso)!"<br><strong>Reportando:</strong> Ela respondeu que não acreditava (nisso).</td></tr>
+    <tr><td>40. <strong>Giorgio:</strong> "Ho dimenticato le chiavi."<br><strong>Reportando:</strong> Giorgio ha ammesso di aver dimenticato le chiavi. <button class="audio-button" onclick="playAudio('Giorgio ha ammesso di aver dimenticato le chiavi.')">🔊</button></td><td><span class="ipa">/ˈdʒɔr.dʒo a amˈmes.so di aˈver di.men.tiˈka.to le ˈkja.vi/</span><br><span class="pronuncia-guia">(DJÓR-djo á am-MÉS-so di a-VÉR di-men-ti-CÁ-to le QUIÁ-vi)</span></td><td><strong>Giorgio:</strong> "Esqueci as chaves."<br><strong>Reportando:</strong> Giorgio admitiu que esqueceu as chaves.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Pettegolezzo in Piazza</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Nei piccoli paesi italiani, la piazza è il cuore della vita sociale. È qui che le persone si incontrano e le notizie, quelle vere e quelle false, viaggiano velocemente. L'altro giorno, ero seduto al bar e ho sentito una conversazione interessante. C'erano due signore anziane che parlavano a bassa voce. La prima ha detto alla seconda che, secondo lei, il figlio del sindaco si sarebbe sposato a settembre. Ha aggiunto che la sua vicina di casa le aveva raccontato che la futura sposa era una ragazza straniera. La seconda signora ha risposto che non ci poteva credere. Le ha chiesto come sapeva tutte queste cose. La prima signora ha sussurrato che non poteva rivelare la sua fonte, ma che era una persona molto affidabile. Questa è la magia del "pettegolezzo" di paese: una piccola notizia diventa una grande storia.
+</p>
+<p><strong>Pergunta:</strong> Qual era a principal fofoca que as duas senhoras estavam discutindo?</p>
+<ol type="A">
+  <li>Che il sindaco si sarebbe dimesso.</li>
+  <li>Che il figlio del sindaco si sarebbe sposato con una ragazza straniera.</li>
+  <li>Che il bar della piazza avrebbe chiuso a settembre.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Transforme em discurso indireto (introdutor no presente): Marco: "Voglio un caffè." -> Marco dice che _________.</li>
+    <li>Transforme em discurso indireto (introdutor no presente): Anna: "Ieri sono andata al mare." -> Anna racconta che ieri _________.</li>
+    <li>Transforme em discurso indireto (introdutor no presente): Loro: "Domani partiremo presto." -> Loro dicono che domani _________.</li>
+    <li>Transforme em discurso indireto (introdutor no presente): Tu mi dici: "Ho bisogno del tuo aiuto." -> Tu mi dici che _________ del _________ aiuto.</li>
+    <li>Transforme a pergunta em indireta (introdutor no presente): Paolo mi chiede: "Vieni alla festa?" -> Paolo mi chiede _________.</li>
+    <li>Transforme a ordem em indireta (introdutor no presente): La mamma mi dice: "Fai i compiti!" -> La mamma mi dice _________.</li>
+    <li>Transforme em discurso indireto (introdutor no PASSADO): Luca ha detto: "Sono stanco." -> Luca ha detto che _________ stanco.</li>
+    <li>Traduza para o italiano: "Ele me perguntou onde eu morava."</li>
+    <li>Transforme em discurso indireto (introdutor no PASSADO): Maria ha detto: "Domani andrò a Roma." -> Maria ha detto che il giorno dopo _________ a Roma.</li>
+    <li>Traduza para o italiano: "Eu não sabia que você tinha falado com ele."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Consoantes `B` vs `V`</h4>
+  <p>Para falantes de português, a distinção entre `B` e `V` pode ser um desafio, já que em muitas variantes do espanhol os sons são parecidos. Em italiano, a diferença é clara e muito importante.</p>
+  <ul>
+    <li><strong>B (Bilabiale):</strong> O som é "explosivo". Os dois lábios se fecham completamente e depois se abrem para soltar o ar.
+      <ul>
+        <li>Ex: <strong>b</strong>ello, <strong>b</strong>uono, a<strong>b</strong>ito, su<strong>b</strong>ito.</li>
+      </ul>
+    </li>
+    <li><strong>V (Labiodentale):</strong> O som é "fricativo". Os dentes superiores tocam levemente o lábio inferior, e o ar passa continuamente.
+      <ul>
+        <li>Ex: <strong>v</strong>ero, <strong>v</strong>oce, a<strong>v</strong>ere, la<strong>v</strong>oro.</li>
+      </ul>
+    </li>
+  </ul>
+   <p>Pratique dizer pares como `boto` (boto/golfinho) e `voto` (voto), sentindo como seus lábios e dentes trabalham de forma diferente para cada som.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Acqua in bocca!</h4>
+  <p>Se alguém na Itália te conta um segredo e quer ter certeza de que você não vai espalhar a notícia, provavelmente terminará a frase com a expressão <strong>"Acqua in bocca!"</strong> (literalmente, "Água na boca!"). É um modo idiomático e divertido de dizer "Mantenha o bico fechado!" ou "Não conte a ninguém!". A imagem é clara: com a boca cheia de água, é impossível falar. É uma expressão muito comum entre amigos e mostra a importância da confiança nas relações interpessoais. Se alguém te disser isso, a fofoca deve parar com você!</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Discorso Indiretto</strong> serve para reportar o que alguém disse sem usar aspas.</li>
+  <li>Requer a transformação de <strong>pronomes</strong>, <strong>possessivos</strong> e <strong>expressões de tempo/lugar</strong>.</li>
+  <li>A transformação dos <strong>tempos verbais</strong> depende do tempo do verbo introdutor (<em>dice che</em> vs <em>ha detto che</em>).</li>
+  <li>Para reportar perguntas, usa-se <strong>chiedere se</strong> (para perguntas sim/não) ou <strong>chiedere + palavra interrogativa</strong> (<em>chiedere dove...</em>).</li>
+  <li>Para reportar ordens, usa-se a estrutura <strong>dire di + infinito</strong>.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Imagine que você conversou com um amigo sobre os planos para o fim de semana. Escreva um pequeno parágrafo (pelo menos 3 frases) reportando o que ele te disse. Use o discurso indireto com o verbo introdutor no presente. Exemplo: <em>"Ho parlato con Marco. Mi dice che questo fine settimana andrà al mare. Aggiunge che mi telefonerà se avrà tempo."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (Che il figlio del sindaco si sarebbe sposato con una ragazza straniera.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>vuole un caffè.</li>
+    <li>ieri è andata al mare.</li>
+    <li>domani partiranno presto.</li>
+    <li>hai bisogno del mio</li>
+    <li>se vengo alla festa.</li>
+    <li>di fare i compiti.</li>
+    <li>era</li>
+    <li>Mi ha chiesto dove abitavo.</li>
+    <li>sarebbe andata</li>
+    <li>Non sapevo che tu gli avessi parlato.</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
